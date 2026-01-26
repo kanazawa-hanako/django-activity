@@ -1,0 +1,5 @@
+Python Version: 3.12.3
+venv active: yes
+Django version: 5.2.6
+runserver working: yes
+git remote set: https://github.com/kanazawa-hanako/django-activity

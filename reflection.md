@@ -1,0 +1,5 @@
+At the start, using Django and Visual Studio Code was confusing because I was not familiar with the tools and setup process yet. There were times where I felt confused, especially when errors appeared and I do not know what caused them. Eventually, by carefully following the given instructions and taking initiative to troubleshoot using online resources when not provided in the material, I was able to set up everything correctly.
+
+This experience helped me realize that learning new frameworks takes patience and practice. The more I work with Django, the more comfortable I become with its structure and workflow. What was complicated to me before now feels a little more manageable each time I use it, and I can see how repetition builds confidence.
+
+Using Django is very helpful when it comes to programming because it encourages organized code and a better understanding of how web applications are built. Overall, this activity taught me that challenges are a normal part of learning in this program, and with persistence and resourcefulness, they can be overcome.
